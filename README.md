@@ -55,7 +55,7 @@ When I'm not coding, I'm immersed in various creative and intellectual pursuits 
 
 
 <!--
-**kdelieva/kdelieva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**kdelieva/kdelieva**  is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
