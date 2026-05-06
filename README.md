@@ -48,7 +48,9 @@ When I'm not coding, I'm immersed in various creative and intellectual pursuits 
 - <strong><a href="https://udemy-certificate.s3.amazonaws.com/image/UC-4914d063-bad2-4efb-bd8b-b0c3e87304e8.jpg">The HTML & CSS Bootcamp</a></strong> - Udemy.com
 - <strong><a href="https://udemy-certificate.s3.amazonaws.com/image/UC-9ef6ed8f-5df1-40ad-bbc9-053ed29dd304.jpg">Build Responsive Real-World Websites with HTML and CSS</a></strong> - Udemy.com
 
+<hr>
 
+[![Katya D. profile views](https://u8views.com/api/v1/github/profiles/281898248/views/day-week-month-total-count.svg)](https://u8views.com/github/kdelieva)
 
 
 
