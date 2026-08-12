@@ -1,22 +1,22 @@
 # Hi there 👋
 
-My name is Katya and I'm a passionate Software Engineering student currently pursuing my studies at Udemy with a focus on JavaScript development. I'm on an exciting journey to become a full-stack developer, combining my love for technology with creative problem-solving.
+My name is Katya and I'm a passionate **student** currently pursuing my studies at Udemy with a focus on JavaScript and Python. Also I learn MBA. I'm on an exciting journey, combining my love for technology with creative problem-solving.
 
 ## 🌐 Website: delieva.bg
-🎓 Currently Learning: Software Engineering with JavaScript at Udemy.com</li>
+🎓 Currently Learning: MBA and Different Technologies</li>
 <br>💻 Technologies: HTML, CSS, JavaScript</li>
 <br>🌱 Always Learning: New technologies and best practices in web development
 <br>📍 Based in: Kazanlak</p>
 
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🚀 My Journey</h2><a id="user-content--my-journey" class="anchor" aria-label="Permalink: 🚀 My Journey" href="#-my-journey"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-I'm currently building my foundation in software development through comprehensive education and hands-on projects. My approach combines structured learning with practical application, ensuring I understand both the theory and real-world implementation of programming concepts.
+I'm currently building my foundation through comprehensive education and hands-on projects. My approach combines structured learning with practical application, ensuring I understand both the theory and real-world implementation of programming concepts.
 
 ## 🎯 Current Focus
-- Mastering JavaScript fundamentals and advanced concepts
+- Mastering fundamentals and advanced concepts
 - Building responsive and accessible web applications
 - Learning modern development frameworks and tools
-- Contributing to open-source projects
-- Developing my problem-solving and algorithmic thinking
+- Contributing
+- Developing my problem-solving, analytical  and algorithmic thinking
 
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">💻 Tech Stack</h2><a id="user-content--tech-stack" class="anchor" aria-label="Permalink: 💻 Tech Stack" href="#-tech-stack"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 
@@ -30,11 +30,7 @@ I'm currently building my foundation in software development through comprehensi
 🎵 Beyond Code
 When I'm not coding, I'm immersed in various creative and intellectual pursuits that inspire my work and keep me balanced:
 
-🎼 Music
-- 🎹 Piano - My primary instrument for expressing creativity
-- 🎸 Acoustic Guitar - For those peaceful, melodic moments
-- 🎻 Violin - Classical training that teaches precision and patience
-<br> 📚 Other Interests
+<br> 📚 Interests
 - 📖 Reading - Always exploring new books across various genres
 - 🎧 Music Listening - Discovering new artists and genres
 - 🎬 Cinema - Appreciating storytelling through film
