@@ -33,6 +33,8 @@ I'm currently building my foundation through comprehensive education and hands-o
 <img width="28" height="28" alt="Git" src="https://github.com/user-attachments/assets/7317dc9e-7041-4df1-bfab-88a7c14e2a6a" />
 <img width="28" height="28" alt="GitHub" src="https://github.com/user-attachments/assets/e7508373-e7ce-41f1-8ef5-7a8a327df324" />
 <img width="28" height="28" alt="VS Code" src="https://github.com/user-attachments/assets/f640671f-bed4-4511-8b61-4f8f47e0be99" />
+<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/8fc2ec44-5b9b-48f6-b871-e443bb7f97ee" />
+
 
 
 🎵 Beyond Code
