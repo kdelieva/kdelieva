@@ -37,10 +37,10 @@ I'm currently building my foundation through comprehensive education and hands-o
 
 <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/952442c7-06f6-490f-8939-ac00d0e6162a" />
 
+<br>
 
-##🎵 Beyond Code
+## 🎵 Beyond Code
 When I'm not coding, I'm immersed in various creative and intellectual pursuits that inspire my work and keep me balanced:
-
 <br> 📚 Interests
 - 📖 Reading - Always exploring new books across various genres
 - 🎧 Music Listening - Discovering new artists and genres
