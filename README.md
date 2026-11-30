@@ -35,9 +35,10 @@ I'm currently building my foundation through comprehensive education and hands-o
 <img width="28" height="28" alt="VS Code" src="https://github.com/user-attachments/assets/f640671f-bed4-4511-8b61-4f8f47e0be99" />
 <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/8fc2ec44-5b9b-48f6-b871-e443bb7f97ee" />
 
+<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/952442c7-06f6-490f-8939-ac00d0e6162a" />
 
 
-🎵 Beyond Code
+##🎵 Beyond Code
 When I'm not coding, I'm immersed in various creative and intellectual pursuits that inspire my work and keep me balanced:
 
 <br> 📚 Interests
