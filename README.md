@@ -25,6 +25,8 @@ I'm currently building my foundation through comprehensive education and hands-o
 <img width="28" height="28" alt="html" src="https://github.com/user-attachments/assets/3d96660a-7d27-41ee-8805-653039219a56" />
 <img width="28" height="28" alt="CSS" src="https://github.com/user-attachments/assets/4a96243d-e82e-4dc7-b74c-dc2e4f5b1fae" />
 <img width="28" height="28" alt="JavaScript" src="https://github.com/user-attachments/assets/9f2086ca-8607-45c7-987d-3d8ba4b8e0c1" />
+<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/e114190d-c67e-48c0-ba04-c01a64c394b6" />
+
 
 
 ### Tools & Platforms
